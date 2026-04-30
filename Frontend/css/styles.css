@@ -19,6 +19,10 @@ body {
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
 
+.login-box input {
+  width: 100%;
+}
+
 .logo {
   color: #8c939b;
   font-weight: bold;
@@ -81,7 +85,25 @@ input {
 
 .password-box {
   position: relative;
+  
 }
+
+.password-box input {
+  width: 100%;
+  padding-right: 10px; /* espacio para el ojo */
+}
+
+.password-box button {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+
+}
+
 
 .password-box span {
   position: absolute;
@@ -98,7 +120,23 @@ input {
 }
 
 .checkbox {
-  margin-top: 10px;
+  width: 100%;
   display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
 
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+
+
+.checkbox label {
+  white-space: nowrap;
+    font-size: 16px;
 }

@@ -1,6 +1,14 @@
 document.addEventListener("DOMContentLoaded", function () {
   const btn = document.getElementById("btnLogin");
 
+const btnVerPassword = document.getElementById("btnVerPassword");
+const inputPassword = document.getElementById("password");
+
+btnVerPassword.addEventListener("click", function () {
+  inputPassword.type = inputPassword.type === "password" ? "text" : "password";
+});
+
+
   btn.addEventListener("click", async function () {
     const correo = document.getElementById("correo").value.trim();
     const password = document.getElementById("password").value.trim();
@@ -11,10 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     try {
-<<<<<<< HEAD
-      const res = await fetch("https://github.com/ravalenciac-max/sistema-asistencia-i3arq.git", {
-=======
-      // 1. Obtener IP pública
       let ipPublica = null;
 
       try {
@@ -25,7 +29,6 @@ document.addEventListener("DOMContentLoaded", function () {
         console.warn("No se pudo obtener IP pública:", error);
       }
 
-      // 2. Obtener GPS, pero sin bloquear el login si falla
       let ubicacionGPS = {
         latitud_gps: null,
         longitud_gps: null,
@@ -44,7 +47,6 @@ document.addEventListener("DOMContentLoaded", function () {
             },
             error => {
               console.warn("GPS no permitido o no disponible:", error.message);
-
               resolve({
                 latitud_gps: null,
                 longitud_gps: null,
@@ -60,9 +62,9 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       }
 
-      // 3. Enviar login al backend
-      const res = await fetch("http://localhost:3000/api/auth/login", {
->>>>>>> 630423f (Actualización: login con GPS y mejoras)
+      const API_URL = "http://localhost:3000";
+
+      const res = await fetch(`${API_URL}/api/auth/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -103,9 +105,5 @@ Precisión GPS: ${ubicacionGPS.precision_gps || "No disponible"} metros`
       alert("No se pudo conectar con el servidor. Revisa la consola F12.");
     }
   });
-<<<<<<< HEAD
+});
 
-});
-=======
-});
->>>>>>> 630423f (Actualización: login con GPS y mejoras)
