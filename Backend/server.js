@@ -1,8 +1,6 @@
 require("./config/db");
 
 const express = require("express");
-
-
 const cors = require("cors");
 
 const app = express();
@@ -13,6 +11,9 @@ app.use(express.json());
 const authRoutes = require("./routes/auth");
 app.use("/api/auth", authRoutes);
 
-app.listen(3000, () => {
-  console.log("Servidor corriendo en http://localhost:3000");
+// 👇 ESTA PARTE ES LA QUE CAMBIAS
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log("Servidor corriendo en puerto " + PORT);
 });
