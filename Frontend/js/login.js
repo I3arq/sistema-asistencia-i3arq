@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
 
       // 3. Enviar login al backend
-      const res = await fetch("http://localhost:3000/api/auth/login", {
+      const res = await fetch("https://sistema-asistencia-i3arq.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
