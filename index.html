@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="./Frontend/css/styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="login-box">
+      <h1 class="logo"> <img class="img-logo" src="./img/Logo1.png" alt="Logo">   ACCESO A I3</h1>
+      <h2>Iniciar sesión</h2>
+        <p class="subtitle">
+            ¿Problemas para iniciar?
+            <a href="https://wa.link/v2ls0u">Comunícate con soporte</a>
+        </p>
+
+            <input type="email" id="correo" placeholder="Email o teléfono">
+    
+                <div class="password-box">
+                <input type="password" id="password" placeholder="Contraseña">
+                <button type="button" id="btnVerPassword">👁</button>
+                </div>
+
+      <a href="https://wa.link/v2ls0u" class="link">¿Has olvidado tu contraseña?</a>
+
+        <div class="checkbox">
+            <input type="checkbox" id="remember">
+            <label for="remember">Mantener sesión iniciada</label>
+        </div>
+
+      <button id="btnLogin" type="button" class="btn primary">
+        Iniciar sesión
+      </button>
+    </div>
+  </div>
+
+  <script src="./Frontend/js/login.js"></script>
+</body>
+</html>
